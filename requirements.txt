@@ -1,10 +1,9 @@
 pandas
 numpy
-scipy
+matplotlib
 scikit-learn
+scipy
 dowhy
 econml
-statsmodels
-matplotlib
-plotly
+networkx
 streamlit
